@@ -16,7 +16,7 @@ Kilpi-Jakonen, E., & Erola, J. (2026). 'Koulutussosiologista tutkimusta suomalai
 koulutus, sosiologia, menetelmät, Suomi, rekisteriaineisto 
 
 ## Viittaus
-Kilpi-Jakonen & Erola. (2026). Koulutussosiologista tutkimusta suomalaisilla rekisteripohjaisilla aineistoilla. Zenodo. 
+Kilpi-Jakonen & Erola. (2026). Koulutussosiologista tutkimusta suomalaisilla rekisteripohjaisilla aineistoilla. Zenodo. https://zenodo.org/records/25274285
 
 
 ## Lisenssi
