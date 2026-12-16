@@ -4,6 +4,8 @@
 
 Elina Kilpi-Jakonen & Jani Erola
 
+[![DOI](https://zenodo.org/badge/github/1497438765.svg)](https://doi.org/10.5281/zenodo.25274284)
+
 ## Kuvaus
 Koodi repositorio tilastokoodeille, joita on käytetty Kilpi-Jakosen ja Erolan kirjoituksessa "Koulutussosiologista tutkimusta suomalaisilla rekisteripohjaisilla aineistoilla" teoksessa J. Varjo, T. Civil-Hirvonen, M. Kalalahti, &amp; H. Kinnari (toim.) Koulutussosiologian metodologiat ja tutkimusmenetelmät.
 
